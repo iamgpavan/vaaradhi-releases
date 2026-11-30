@@ -6,7 +6,8 @@ This repository only holds release builds; see [Releases](../../releases).
 ## Install
 
 ```bash
-brew install iamgpavan/vaaradhi/vaaradhi
+brew tap iamgpavan/vaaradhi    # once
+brew install vaaradhi
 ```
 
 Or download `Vaaradhi_<version>_universal.dmg` from the latest release and drag
