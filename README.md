@@ -2,6 +2,7 @@
 
 Vaaradhi is a macOS database client for Postgres, MySQL, MongoDB and Redis.
 This repository only holds release builds; see [Releases](../../releases).
+Documentation: <https://iamgpavan.github.io/vaaradhi-releases/>
 
 ## Install
 
@@ -28,3 +29,8 @@ then open **System Settings → Privacy & Security → Open Anyway**, or run
 `xattr -dr com.apple.quarantine /Applications/Vaaradhi.app`.
 
 Only install builds from this repository.
+
+## License
+
+Vaaradhi © 2026 Pavan Gattupalli, licensed under the Apache License 2.0.
+The name and logo are not licensed. See [License & trademark](https://iamgpavan.github.io/vaaradhi-releases/legal).
