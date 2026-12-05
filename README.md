@@ -1,30 +1,24 @@
 # Vaaradhi downloads
 
-Vaaradhi is a macOS database client for Postgres, MySQL, MongoDB and Redis.
-This repository only holds release builds; see [Releases](../../releases).
+Release builds of [Vaaradhi](https://github.com/iamgpavan/vaaradhi), a security-first desktop
+client for PostgreSQL, MySQL / MariaDB, SQLite, Redis and MongoDB on macOS, Windows and Linux.
+
+- **Source code, issues and security reports:** [iamgpavan/vaaradhi](https://github.com/iamgpavan/vaaradhi)
+- **Documentation:** <https://iamgpavan.github.io/vaaradhi/>
+- **Downloads:** [Releases](../../releases)
 
 ## Install
 
+macOS with Homebrew:
+
 ```bash
-brew tap iamgpavan/vaaradhi    # once
-brew trust iamgpavan/vaaradhi  # once: Homebrew asks you to trust third-party taps
+brew tap iamgpavan/vaaradhi && brew trust iamgpavan/vaaradhi
 brew install vaaradhi
 ```
 
-Or download `Vaaradhi_<version>_universal.dmg` from the latest release and drag
-Vaaradhi to Applications. macOS 12 or later, Apple Silicon or Intel.
+Or download the installer for your system from the [latest release](../../releases): `.dmg`
+(macOS), `.msi` or `-setup.exe` (Windows), `.deb`, `.rpm` or `.AppImage` (Linux). The
+[install guide](https://iamgpavan.github.io/vaaradhi/guide/install) covers verifying the
+download with `SHA256SUMS` and opening unsigned beta builds.
 
-## Beta builds are not notarised yet
-
-macOS blocks the first launch of a build that isn't notarised. Homebrew clears this
-for you. For a manual download, first check the file against `SHA256SUMS` from the
-same release:
-
-```bash
-cd ~/Downloads && shasum -a 256 -c SHA256SUMS --ignore-missing
-```
-
-then open **System Settings → Privacy & Security → Open Anyway**, or run
-`xattr -dr com.apple.quarantine /Applications/Vaaradhi.app`.
-
-Only install builds from this repository.
+Only install builds from this repository or the Homebrew tap.
